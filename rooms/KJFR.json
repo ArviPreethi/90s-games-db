@@ -5,7 +5,7 @@
   "hostName": "Arvi",
   "phase": "PICK",
   "round": 2,
-  "version": 9,
+  "version": 10,
   "players": [
     {
       "userKey": "arvi",
@@ -64,10 +64,10 @@
   },
   "unfolded": {
     "arvi": false,
-    "bot_1_1797254770753": false,
-    "bot_2_1797254770753": false,
-    "bot_3_1797254770753": false,
-    "bot_4_1797254770753": false
+    "bot_1_1797254770753": true,
+    "bot_2_1797254770753": true,
+    "bot_3_1797254770753": true,
+    "bot_4_1797254770753": true
   },
   "accusedKey": null,
   "guessCorrect": null,
@@ -75,5 +75,5 @@
   "roundEndTime": 0,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254817734
+  "updatedAt": 1797254819036
 }
