@@ -3,7 +3,7 @@
   "gameType": "npat",
   "hostKey": "arvi",
   "hostName": "Arvi",
-  "phase": "lobby",
+  "phase": "npat_playing",
   "round": 1,
   "players": [
     {
@@ -26,9 +26,9 @@
   "unfolded": {},
   "accusedKey": null,
   "guessCorrect": null,
-  "currentLetter": "?",
-  "roundEndTime": 0,
+  "currentLetter": "T",
+  "roundEndTime": 1797254645030,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254578655
+  "updatedAt": 1797254585030
 }
