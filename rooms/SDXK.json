@@ -3,7 +3,7 @@
   "gameType": "npat",
   "hostKey": "arvi",
   "hostName": "Arvi",
-  "phase": "npat_playing",
+  "phase": "npat_scored",
   "round": 1,
   "players": [
     {
@@ -18,7 +18,7 @@
       "username": "Pinky (Bot)",
       "avatar": "👧🏽",
       "isBot": true,
-      "score": 0
+      "score": 40
     }
   ],
   "roundHistory": [],
@@ -28,7 +28,23 @@
   "guessCorrect": null,
   "currentLetter": "T",
   "roundEndTime": 1797254645030,
-  "submissions": {},
-  "roundScores": {},
-  "updatedAt": 1797254585030
+  "submissions": {
+    "arvi": {
+      "name": "",
+      "place": "",
+      "animal": "",
+      "thing": ""
+    },
+    "bot_1797254578655": {
+      "name": "Tarun",
+      "place": "Tamil Nadu",
+      "animal": "Tiger",
+      "thing": "Table"
+    }
+  },
+  "roundScores": {
+    "arvi": 0,
+    "bot_1797254578655": 40
+  },
+  "updatedAt": 1797254590726
 }
