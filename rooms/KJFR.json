@@ -3,9 +3,9 @@
   "gameType": "rajarani",
   "hostKey": "arvi",
   "hostName": "Arvi",
-  "phase": "LOBBY",
+  "phase": "SHUFFLE",
   "round": 1,
-  "version": 2,
+  "version": 3,
   "players": [
     {
       "userKey": "arvi",
@@ -13,16 +13,56 @@
       "avatar": "👦🏽",
       "isBot": false,
       "score": 0
+    },
+    {
+      "userKey": "bot_1_1797254770753",
+      "username": "Chintu (Bot)",
+      "avatar": "🤓",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "userKey": "bot_2_1797254770753",
+      "username": "Pinky (Bot)",
+      "avatar": "👧🏽",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "userKey": "bot_3_1797254770753",
+      "username": "Bunty (Bot)",
+      "avatar": "😎",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "userKey": "bot_4_1797254770753",
+      "username": "Meena (Bot)",
+      "avatar": "🚀",
+      "isBot": true,
+      "score": 0
     }
   ],
   "roundHistory": [],
-  "assignedRoles": {},
-  "unfolded": {},
+  "assignedRoles": {
+    "arvi": "Police",
+    "bot_1_1797254770753": "Raja",
+    "bot_2_1797254770753": "Milkman",
+    "bot_3_1797254770753": "Rani",
+    "bot_4_1797254770753": "Thirudan"
+  },
+  "unfolded": {
+    "arvi": false,
+    "bot_1_1797254770753": false,
+    "bot_2_1797254770753": false,
+    "bot_3_1797254770753": false,
+    "bot_4_1797254770753": false
+  },
   "accusedKey": null,
   "guessCorrect": null,
   "currentLetter": "?",
   "roundEndTime": 0,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254765662
+  "updatedAt": 1797254770753
 }
