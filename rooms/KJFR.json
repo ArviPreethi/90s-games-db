@@ -3,9 +3,9 @@
   "gameType": "rajarani",
   "hostKey": "arvi",
   "hostName": "Arvi",
-  "phase": "ROUND_OVER",
+  "phase": "SHUFFLE",
   "round": 2,
-  "version": 7,
+  "version": 8,
   "players": [
     {
       "userKey": "arvi",
@@ -57,23 +57,23 @@
   ],
   "assignedRoles": {
     "arvi": "Police",
-    "bot_1_1797254770753": "Raja",
+    "bot_1_1797254770753": "Thirudan",
     "bot_2_1797254770753": "Milkman",
     "bot_3_1797254770753": "Rani",
-    "bot_4_1797254770753": "Thirudan"
+    "bot_4_1797254770753": "Raja"
   },
   "unfolded": {
-    "arvi": true,
-    "bot_1_1797254770753": true,
-    "bot_2_1797254770753": true,
-    "bot_3_1797254770753": true,
-    "bot_4_1797254770753": true
+    "arvi": false,
+    "bot_1_1797254770753": false,
+    "bot_2_1797254770753": false,
+    "bot_3_1797254770753": false,
+    "bot_4_1797254770753": false
   },
-  "accusedKey": "bot_4_1797254770753",
-  "guessCorrect": true,
+  "accusedKey": null,
+  "guessCorrect": null,
   "currentLetter": "?",
   "roundEndTime": 0,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254796994
+  "updatedAt": 1797254815731
 }
