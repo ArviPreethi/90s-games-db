@@ -1,0 +1,28 @@
+{
+  "code": "KJFR",
+  "gameType": "rajarani",
+  "hostKey": "arvi",
+  "hostName": "Arvi",
+  "phase": "LOBBY",
+  "round": 1,
+  "version": 2,
+  "players": [
+    {
+      "userKey": "arvi",
+      "username": "Arvi",
+      "avatar": "👦🏽",
+      "isBot": false,
+      "score": 0
+    }
+  ],
+  "roundHistory": [],
+  "assignedRoles": {},
+  "unfolded": {},
+  "accusedKey": null,
+  "guessCorrect": null,
+  "currentLetter": "?",
+  "roundEndTime": 0,
+  "submissions": {},
+  "roundScores": {},
+  "updatedAt": 1797254765662
+}
