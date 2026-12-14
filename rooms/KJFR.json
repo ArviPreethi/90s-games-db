@@ -3,9 +3,9 @@
   "gameType": "rajarani",
   "hostKey": "arvi",
   "hostName": "Arvi",
-  "phase": "PICK",
+  "phase": "POLICE_GUESS",
   "round": 1,
-  "version": 5,
+  "version": 6,
   "players": [
     {
       "userKey": "arvi",
@@ -52,7 +52,7 @@
     "bot_4_1797254770753": "Thirudan"
   },
   "unfolded": {
-    "arvi": false,
+    "arvi": true,
     "bot_1_1797254770753": true,
     "bot_2_1797254770753": true,
     "bot_3_1797254770753": true,
@@ -64,5 +64,5 @@
   "roundEndTime": 0,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254774063
+  "updatedAt": 1797254776583
 }
