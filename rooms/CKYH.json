@@ -12,6 +12,34 @@
       "avatar": "👦🏽",
       "isBot": false,
       "score": 0
+    },
+    {
+      "userKey": "bot_1_1797254287678",
+      "username": "Chintu (Bot)",
+      "avatar": "🤓",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "userKey": "bot_2_1797254287678",
+      "username": "Pinky (Bot)",
+      "avatar": "👧🏽",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "userKey": "bot_3_1797254287678",
+      "username": "Bunty (Bot)",
+      "avatar": "😎",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "userKey": "bot_4_1797254287678",
+      "username": "Meena (Bot)",
+      "avatar": "🚀",
+      "isBot": true,
+      "score": 0
     }
   ],
   "roundHistory": [],
@@ -23,5 +51,5 @@
   "roundEndTime": 0,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254272973
+  "updatedAt": 1797254287678
 }
