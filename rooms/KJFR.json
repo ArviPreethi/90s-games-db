@@ -3,9 +3,9 @@
   "gameType": "rajarani",
   "hostKey": "arvi",
   "hostName": "Arvi",
-  "phase": "SHUFFLE",
+  "phase": "PICK",
   "round": 1,
-  "version": 3,
+  "version": 4,
   "players": [
     {
       "userKey": "arvi",
@@ -64,5 +64,5 @@
   "roundEndTime": 0,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254770753
+  "updatedAt": 1797254772757
 }
