@@ -12,6 +12,13 @@
       "avatar": "👦🏽",
       "isBot": false,
       "score": 0
+    },
+    {
+      "userKey": "bot_1797254578655",
+      "username": "Pinky (Bot)",
+      "avatar": "👧🏽",
+      "isBot": true,
+      "score": 0
     }
   ],
   "roundHistory": [],
@@ -23,5 +30,5 @@
   "roundEndTime": 0,
   "submissions": {},
   "roundScores": {},
-  "updatedAt": 1797254568019
+  "updatedAt": 1797254578655
 }
