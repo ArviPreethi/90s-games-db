@@ -2,9 +2,9 @@
   "code": "9NJ7",
   "game": "rajarani",
   "host": "arvi",
-  "version": 9,
+  "version": 10,
   "round": 2,
-  "phase": "SHUFFLE",
+  "phase": "PICK",
   "players": [
     {
       "username": "arvi",
@@ -70,5 +70,5 @@
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797883108041
+  "updatedAt": 1797883112141
 }
