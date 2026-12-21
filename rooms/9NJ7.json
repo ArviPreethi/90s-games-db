@@ -2,37 +2,37 @@
   "code": "9NJ7",
   "game": "rajarani",
   "host": "arvi",
-  "version": 7,
+  "version": 8,
   "round": 1,
-  "phase": "POLICE_GUESS",
+  "phase": "ROUND_OVER",
   "players": [
     {
       "username": "arvi",
       "nickname": "Arvi",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 0
+      "score": 800
     },
     {
       "username": "pree",
       "nickname": "Pree",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 0
+      "score": 500
     },
     {
       "username": "bot_karthik",
       "nickname": "Karthik (Bot)",
       "avatar": "🤓",
       "isBot": true,
-      "score": 0
+      "score": 300
     },
     {
       "username": "bot_divya",
       "nickname": "Divya (Bot)",
       "avatar": "👧🏽",
       "isBot": true,
-      "score": 0
+      "score": 1000
     },
     {
       "username": "bot_suresh",
@@ -42,7 +42,18 @@
       "score": 0
     }
   ],
-  "roundHistory": [],
+  "roundHistory": [
+    {
+      "round": 1,
+      "points": {
+        "arvi": 800,
+        "pree": 500,
+        "bot_karthik": 300,
+        "bot_divya": 1000,
+        "bot_suresh": 0
+      }
+    }
+  ],
   "roles": {
     "arvi": "RANI",
     "pree": "POLICE",
@@ -57,9 +68,12 @@
     "arvi": true,
     "pree": true
   },
-  "policeGuess": null,
+  "policeGuess": {
+    "suspect": "bot_suresh",
+    "caught": true
+  },
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797883051670
+  "updatedAt": 1797883077588
 }
