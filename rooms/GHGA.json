@@ -2,7 +2,7 @@
   "code": "GHGA",
   "game": "rajarani",
   "host": "arvi",
-  "version": 5,
+  "version": 6,
   "round": 1,
   "phase": "PICK",
   "players": [
@@ -53,11 +53,12 @@
   "revealed": {
     "bot_karthik": true,
     "bot_divya": true,
-    "bot_suresh": true
+    "bot_suresh": true,
+    "arvi": true
   },
   "policeGuess": null,
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797860435688
+  "updatedAt": 1797860445872
 }
