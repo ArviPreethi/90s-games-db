@@ -2,16 +2,16 @@
   "code": "PZQ7",
   "game": "npat",
   "host": "arvi",
-  "version": 7,
+  "version": 8,
   "round": 1,
-  "phase": "PLAYING",
+  "phase": "RESULTS",
   "players": [
     {
       "username": "arvi",
       "nickname": "Arvi",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 40
+      "score": 80
     }
   ],
   "roundHistory": [],
@@ -20,8 +20,15 @@
   "policeGuess": null,
   "letter": "S",
   "roundEndsAt": 1797860920973,
-  "answers": {},
-  "updatedAt": 1797860860973,
+  "answers": {
+    "arvi": {
+      "name": "SDWED",
+      "place": "SDE",
+      "animal": "SAADFA",
+      "thing": "SADDFAF"
+    }
+  },
+  "updatedAt": 1797860872763,
   "lastRoundPts": {
     "arvi": 40
   }
