@@ -2,9 +2,9 @@
   "code": "BC3N",
   "game": "rajarani",
   "host": "arvi",
-  "version": 3,
+  "version": 4,
   "round": 1,
-  "phase": "LOBBY",
+  "phase": "SHUFFLE",
   "players": [
     {
       "username": "arvi",
@@ -19,14 +19,45 @@
       "avatar": "👦🏽",
       "isBot": false,
       "score": 0
+    },
+    {
+      "username": "bot_karthik",
+      "nickname": "Karthik (Bot)",
+      "avatar": "🤓",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "username": "bot_divya",
+      "nickname": "Divya (Bot)",
+      "avatar": "👧🏽",
+      "isBot": true,
+      "score": 0
+    },
+    {
+      "username": "bot_suresh",
+      "nickname": "Suresh (Bot)",
+      "avatar": "😎",
+      "isBot": true,
+      "score": 0
     }
   ],
   "roundHistory": [],
-  "roles": {},
-  "revealed": {},
+  "roles": {
+    "arvi": "RANI",
+    "pree": "RAJA",
+    "bot_karthik": "THIRUDAN",
+    "bot_divya": "POLICE",
+    "bot_suresh": "MILKMAN"
+  },
+  "revealed": {
+    "bot_karthik": true,
+    "bot_divya": true,
+    "bot_suresh": true
+  },
   "policeGuess": null,
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797860616451
+  "updatedAt": 1797860627048
 }
