@@ -2,16 +2,16 @@
   "code": "GF4A",
   "game": "npat",
   "host": "arvi",
-  "version": 6,
+  "version": 7,
   "round": 1,
-  "phase": "PLAYING",
+  "phase": "RESULTS",
   "players": [
     {
       "username": "arvi",
       "nickname": "Arvi",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 0
+      "score": 40
     },
     {
       "username": "pree",
@@ -27,10 +27,17 @@
   "policeGuess": null,
   "letter": "P",
   "roundEndsAt": 1797883237080,
-  "answers": {},
-  "updatedAt": 1797883177080,
+  "answers": {
+    "arvi": {
+      "name": "Praveen",
+      "place": "Pubjab",
+      "animal": "Pig",
+      "thing": "Purse"
+    }
+  },
+  "updatedAt": 1797883201884,
   "lastRoundPts": {
-    "arvi": 0,
+    "arvi": 40,
     "pree": 0
   }
 }
