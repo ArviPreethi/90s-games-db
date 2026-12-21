@@ -2,16 +2,16 @@
   "code": "PZQ7",
   "game": "npat",
   "host": "arvi",
-  "version": 5,
+  "version": 6,
   "round": 1,
-  "phase": "PLAYING",
+  "phase": "RESULTS",
   "players": [
     {
       "username": "arvi",
       "nickname": "Arvi",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 0
+      "score": 40
     }
   ],
   "roundHistory": [],
@@ -20,9 +20,16 @@
   "policeGuess": null,
   "letter": "C",
   "roundEndsAt": 1797860890712,
-  "answers": {},
-  "updatedAt": 1797860830713,
+  "answers": {
+    "arvi": {
+      "name": "Cavin",
+      "place": "canaDA",
+      "animal": "CAT",
+      "thing": "CAN"
+    }
+  },
+  "updatedAt": 1797860850770,
   "lastRoundPts": {
-    "arvi": 0
+    "arvi": 40
   }
 }
