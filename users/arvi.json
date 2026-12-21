@@ -1,10 +1,13 @@
 {
   "userKey": "arvi",
-  "username": "Arvi",
+  "username": "arvi",
   "displayName": "Arvi",
   "pin": "1234",
   "avatar": "👦🏽",
-  "totalPoints": 1000,
+  "totalPoints": 1040,
   "gamesPlayed": 3,
-  "createdAt": "2026-12-14T13:17:24.154Z"
+  "createdAt": "2026-12-14T13:17:24.154Z",
+  "nickname": "Arvi",
+  "password": "1234",
+  "points": 1040
 }
