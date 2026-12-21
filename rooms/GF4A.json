@@ -11,14 +11,14 @@
       "nickname": "Arvi",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 40
+      "score": 0
     },
     {
       "username": "pree",
       "nickname": "Pree",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 0
+      "score": 40
     }
   ],
   "roundHistory": [],
@@ -28,16 +28,16 @@
   "letter": "P",
   "roundEndsAt": 1797883237080,
   "answers": {
-    "arvi": {
-      "name": "Praveen",
-      "place": "Pubjab",
-      "animal": "Pig",
-      "thing": "Purse"
+    "pree": {
+      "name": "Parvathi",
+      "place": "Paris",
+      "animal": "Polar bear",
+      "thing": "Paper"
     }
   },
-  "updatedAt": 1797883201884,
+  "updatedAt": 1797883203671,
   "lastRoundPts": {
-    "arvi": 40,
-    "pree": 0
+    "arvi": 0,
+    "pree": 40
   }
 }
