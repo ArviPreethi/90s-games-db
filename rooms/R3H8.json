@@ -2,13 +2,20 @@
   "code": "R3H8",
   "game": "rajarani",
   "host": "arvi",
-  "version": 2,
+  "version": 3,
   "round": 1,
   "phase": "LOBBY",
   "players": [
     {
       "username": "arvi",
       "nickname": "Arvi",
+      "avatar": "👦🏽",
+      "isBot": false,
+      "score": 0
+    },
+    {
+      "username": "pree",
+      "nickname": "Pree",
       "avatar": "👦🏽",
       "isBot": false,
       "score": 0
@@ -21,5 +28,5 @@
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797860696610
+  "updatedAt": 1797860706043
 }
