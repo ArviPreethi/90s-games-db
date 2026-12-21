@@ -1,10 +1,13 @@
 {
   "userKey": "pree",
-  "username": "Pree",
+  "username": "pree",
   "displayName": "Pree",
   "pin": "1234",
   "avatar": "👦🏽",
-  "totalPoints": 0,
+  "totalPoints": 1000,
   "gamesPlayed": 0,
-  "createdAt": "2026-12-14T13:28:36.263Z"
+  "createdAt": "2026-12-14T13:28:36.263Z",
+  "nickname": "Pree",
+  "password": "1234",
+  "points": 1000
 }
