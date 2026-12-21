@@ -2,9 +2,9 @@
   "code": "PZQ7",
   "game": "npat",
   "host": "arvi",
-  "version": 3,
+  "version": 4,
   "round": 1,
-  "phase": "PLAYING",
+  "phase": "RESULTS",
   "players": [
     {
       "username": "arvi",
@@ -20,6 +20,16 @@
   "policeGuess": null,
   "letter": "S",
   "roundEndsAt": 1797860870134,
-  "answers": {},
-  "updatedAt": 1797860810134
+  "answers": {
+    "arvi": {
+      "name": "s",
+      "place": "s",
+      "animal": "s",
+      "thing": "s"
+    }
+  },
+  "updatedAt": 1797860821275,
+  "lastRoundPts": {
+    "arvi": 0
+  }
 }
