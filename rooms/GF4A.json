@@ -2,9 +2,9 @@
   "code": "GF4A",
   "game": "npat",
   "host": "arvi",
-  "version": 5,
+  "version": 6,
   "round": 1,
-  "phase": "RESULTS",
+  "phase": "PLAYING",
   "players": [
     {
       "username": "arvi",
@@ -25,17 +25,10 @@
   "roles": {},
   "revealed": {},
   "policeGuess": null,
-  "letter": "A",
-  "roundEndsAt": 1797883214329,
-  "answers": {
-    "pree": {
-      "name": "",
-      "place": "",
-      "animal": "",
-      "thing": ""
-    }
-  },
-  "updatedAt": 1797883169595,
+  "letter": "P",
+  "roundEndsAt": 1797883237080,
+  "answers": {},
+  "updatedAt": 1797883177080,
   "lastRoundPts": {
     "arvi": 0,
     "pree": 0
