@@ -2,9 +2,9 @@
   "code": "R3H8",
   "game": "rajarani",
   "host": "arvi",
-  "version": 8,
-  "round": 1,
-  "phase": "ROUND_OVER",
+  "version": 9,
+  "round": 2,
+  "phase": "SHUFFLE",
   "players": [
     {
       "username": "arvi",
@@ -55,25 +55,20 @@
     }
   ],
   "roles": {
-    "arvi": "MILKMAN",
-    "pree": "POLICE",
-    "bot_karthik": "RANI",
-    "bot_divya": "RAJA",
-    "bot_suresh": "THIRUDAN"
+    "arvi": "RAJA",
+    "pree": "RANI",
+    "bot_karthik": "THIRUDAN",
+    "bot_divya": "POLICE",
+    "bot_suresh": "MILKMAN"
   },
   "revealed": {
     "bot_karthik": true,
     "bot_divya": true,
-    "bot_suresh": true,
-    "arvi": true,
-    "pree": true
+    "bot_suresh": true
   },
-  "policeGuess": {
-    "suspect": "arvi",
-    "caught": false
-  },
+  "policeGuess": null,
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797860737594
+  "updatedAt": 1797860753548
 }
