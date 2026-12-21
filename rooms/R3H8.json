@@ -2,16 +2,16 @@
   "code": "R3H8",
   "game": "rajarani",
   "host": "arvi",
-  "version": 7,
+  "version": 8,
   "round": 1,
-  "phase": "POLICE_GUESS",
+  "phase": "ROUND_OVER",
   "players": [
     {
       "username": "arvi",
       "nickname": "Arvi",
       "avatar": "👦🏽",
       "isBot": false,
-      "score": 0
+      "score": 300
     },
     {
       "username": "pree",
@@ -25,24 +25,35 @@
       "nickname": "Karthik (Bot)",
       "avatar": "🤓",
       "isBot": true,
-      "score": 0
+      "score": 800
     },
     {
       "username": "bot_divya",
       "nickname": "Divya (Bot)",
       "avatar": "👧🏽",
       "isBot": true,
-      "score": 0
+      "score": 1000
     },
     {
       "username": "bot_suresh",
       "nickname": "Suresh (Bot)",
       "avatar": "😎",
       "isBot": true,
-      "score": 0
+      "score": 500
     }
   ],
-  "roundHistory": [],
+  "roundHistory": [
+    {
+      "round": 1,
+      "points": {
+        "arvi": 300,
+        "pree": 0,
+        "bot_karthik": 800,
+        "bot_divya": 1000,
+        "bot_suresh": 500
+      }
+    }
+  ],
   "roles": {
     "arvi": "MILKMAN",
     "pree": "POLICE",
@@ -57,9 +68,12 @@
     "arvi": true,
     "pree": true
   },
-  "policeGuess": null,
+  "policeGuess": {
+    "suspect": "arvi",
+    "caught": false
+  },
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797860726158
+  "updatedAt": 1797860737594
 }
