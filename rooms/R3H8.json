@@ -2,9 +2,9 @@
   "code": "R3H8",
   "game": "rajarani",
   "host": "arvi",
-  "version": 6,
+  "version": 7,
   "round": 1,
-  "phase": "PICK",
+  "phase": "POLICE_GUESS",
   "players": [
     {
       "username": "arvi",
@@ -54,11 +54,12 @@
     "bot_karthik": true,
     "bot_divya": true,
     "bot_suresh": true,
-    "arvi": true
+    "arvi": true,
+    "pree": true
   },
   "policeGuess": null,
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797860722961
+  "updatedAt": 1797860726158
 }
