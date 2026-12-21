@@ -2,9 +2,9 @@
   "code": "R3H8",
   "game": "rajarani",
   "host": "arvi",
-  "version": 9,
+  "version": 10,
   "round": 2,
-  "phase": "SHUFFLE",
+  "phase": "PICK",
   "players": [
     {
       "username": "arvi",
@@ -70,5 +70,5 @@
   "letter": "?",
   "roundEndsAt": null,
   "answers": {},
-  "updatedAt": 1797860753548
+  "updatedAt": 1797860758195
 }
